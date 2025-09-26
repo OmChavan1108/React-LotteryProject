@@ -1,0 +1,20 @@
+.tickets {
+  border: 1px solid black;
+  margin:20px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: hotpink ;
+  color: blue;
+  font-size: larger;
+  font-weight: bolder;
+}
+
+.btn{
+  background-color:red ;
+  color: white;
+}
+
+.btn:hover{
+  background-color: lightcoral;
+  color: black;
+}
